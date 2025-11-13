@@ -1,0 +1,17 @@
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmAddCustomer.resources
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmCustomer.resources
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.GenerateResource.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfoInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfo.cs
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.CoreCompileInputs.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.exe
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.deps.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.runtimeconfig.json
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\refint\CustomerMaintenance.dll
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.pdb
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.genruntimeconfig.cache
+C:\Users\4give\OneDrive\Documents\School Files\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\ref\CustomerMaintenance.dll
